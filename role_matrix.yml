@@ -1,0 +1,11 @@
+sys_admin:
+  scope: org
+  permissions:
+    - iam.user.read
+    - iam.user.manage
+    - iam.role.assign
+    - sys.config.manage
+    - audit.log.read
+staff:
+  scope: site
+  permissions: []

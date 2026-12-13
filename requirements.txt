@@ -1,0 +1,5 @@
+fastapi==0.168.0
+starlette==1.10.0
+httpx==0.29.0
+pytest==9.2.0
+PyYAML==6.0.4
